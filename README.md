@@ -29,7 +29,7 @@ by different engines without changing the option classes.
 
 ## Build
 
-Requirements: C++[17/20] compiler, CMake [version], Boost [version].
+Requirements: C++[17/20] compiler, CMake [3.15+], Boost [1.7x+].
 
     git clone https://github.com/jasonliu7324/cppoptions
     cd cppoptions
